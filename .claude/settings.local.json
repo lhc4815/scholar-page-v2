@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(do sed -i 's/yellow-600/orange-600/g; s/yellow-500/orange-600/g; s/yellow-400/orange-500/g; s/yellow-50/orange-50/g; s/bg-yellow-600/bg-orange-600/g; s/bg-yellow-500/bg-orange-600/g; s/hover:bg-yellow-600/hover:bg-orange-700/g; s/hover:bg-yellow-500/hover:bg-orange-700/g; s/text-yellow-/text-orange-/g' \"$file\")",
+      "Bash(do sed -i 's/orange-600/slate-400/g; s/orange-700/slate-500/g; s/orange-500/slate-300/g; s/orange-400/slate-300/g; s/orange-100/slate-100/g; s/orange-50/slate-50/g; s/text-orange-/text-slate-/g; s/bg-orange-/bg-slate-/g' \"$file\")",
+      "Bash(for file in about.html contact.html news.html programs.html program-detail.html strategies.html)",
+      "Bash(do sed -i 's/<style>/<style>\\n        .snu-blue { color: #003087; }\\n        .bg-snu-blue { background-color: #003087; }\\n        .snu-gold { color: #9F8052; }\\n        .bg-snu-gold { background-color: #9F8052; }\\n        .hover\\\\:bg-snu-gold:hover { background-color: #8B6F47; }/' \"$file\")",
+      "Bash(do sed -i 's/text-blue-900/snu-blue/g; s/bg-blue-900/bg-snu-blue/g; s/text-blue-800/snu-blue/g; s/bg-blue-800/bg-snu-blue/g; s/text-blue-700/snu-blue/g; s/bg-blue-700/bg-snu-blue/g; s/bg-slate-400/bg-snu-gold/g; s/text-slate-400/snu-gold/g; s/hover:bg-slate-500/hover:bg-snu-gold/g' \"$file\")",
+      "Bash(do sed -i 's/text-slate-800/snu-gold/g; s/bg-slate-100/bg-snu-gold/g; s/text-slate-500/snu-gold/g; s/bg-slate-50/bg-gray-50/g; s/hover:text-snu-blue/hover:snu-blue/g' \"$file\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

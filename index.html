@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스콜라시프트 - 입시 전문가 집단</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 48, 135, 0.9), rgba(0, 48, 135, 0.8)),
+                        url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3') center/cover;
+        }
+        .snu-blue { color: #003087; }
+        .bg-snu-blue { background-color: #003087; }
+        .hover\:text-snu-blue:hover { color: #003087; }
+
+        /* Gold Gradient Styles */
+        .snu-gold { color: #9F8052; } /* Fallback */
+        .text-gold-gradient {
+            background: linear-gradient(to bottom, #E4C98A, #9F8052 75%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            display: inline-block;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(to bottom, #E4C98A, #9F8052);
+            color: white;
+            border: none;
+        }
+        .hover\:bg-gold-gradient-dark:hover {
+            background: linear-gradient(to bottom, #D4B97A, #8F7242);
+        }
+        .hover\:snu-gold:hover { color: #9F8052; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- 헤더 -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                                <a href="index.html">
+                    <div class="text-2xl font-bold snu-blue leading-tight">스콜라시프트</div>
+                    <div class="text-[0.6rem] snu-blue font-medium tracking-[0.2em] -mt-1">SCHOLARSHIFT LAB</div>
+                </a>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="snu-blue hover:snu-gold font-medium">메인</a></li>
+                    <li><a href="about.html" class="snu-blue hover:snu-gold font-medium">소개</a></li>
+                    <li><a href="programs.html" class="snu-blue hover:snu-gold font-medium">프로그램</a></li>
+                    <li><a href="news.html" class="snu-blue hover:snu-gold font-medium">공지사항</a></li>
+                    <li><a href="strategies.html" class="snu-blue hover:snu-gold font-medium">입시전략</a></li>
+                    <li><a href="contact.html" class="snu-blue hover:snu-gold font-medium">상담신청</a></li>
+                </ul>
+                <button class="md:hidden">
+                    <span class="block w-6 h-0.5 bg-snu-blue mb-1"></span>
+                    <span class="block w-6 h-0.5 bg-snu-blue mb-1"></span>
+                    <span class="block w-6 h-0.5 bg-snu-blue"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero-bg min-h-screen flex items-center justify-center text-white">
+        <div class="text-center max-w-4xl mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+                입시 전문가 집단<br>
+                <span class="text-gold-gradient">스콜라시프트</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light">
+                체계적인 입시 전략으로 여러분의 꿈을 현실로 만들어드립니다
+            </p>
+            <a href="contact.html" class="inline-block bg-gold-gradient hover:bg-gold-gradient-dark px-8 py-4 rounded-lg text-lg font-semibold transition duration-300 transform hover:scale-105">
+                상담 신청하기
+            </a>
+        </div>
+    </section>
+
+    <!-- 핵심 가치 섹션 -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold snu-blue mb-4">왜 스콜라시프트인가?</h2>
+                <p class="text-xl text-gray-700">입시 성공을 위한 차별화된 접근</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-snu-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold snu-blue mb-4">개인 맞춤형 전략</h3>
+                    <p class="text-gray-700">학생 개인의 특성과 목표에 맞는 최적화된 입시 전략을 제공합니다.</p>
+                </div>
+                <div class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-snu-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold snu-blue mb-4">풍부한 경험</h3>
+                    <p class="text-gray-700">대치동 입시센터 출신 전문가들의 풍부한 노하우와 실전 경험을 제공합니다.</p>
+                </div>
+                <div class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition duration-300">
+                    <div class="w-16 h-16 bg-snu-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold snu-blue mb-4">체계적 관리</h3>
+                    <p class="text-gray-700">입시 준비부터 합격까지 전 과정을 체계적으로 관리하고 지원합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 성과 섹션 -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold snu-blue mb-4">스콜라시프트의 성과</h2>
+                <p class="text-xl text-gray-700">숫자로 증명하는 우리의 실력</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl font-bold snu-blue mb-2">95%</div>
+                    <p class="snu-blue font-medium">목표 대학 합격률</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold snu-blue mb-2">500+</div>
+                    <p class="snu-blue font-medium">합격생 배출</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold snu-blue mb-2">15년</div>
+                    <p class="snu-blue font-medium">입시 전문 경험</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold snu-blue mb-2">1:1</div>
+                    <p class="snu-blue font-medium">개인 맞춤 컨설팅</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 섹션 -->
+    <section class="py-20 bg-snu-blue text-white">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-4xl font-bold mb-6">입시 성공의 첫걸음을 내딛어보세요</h2>
+            <p class="text-xl mb-8 text-gray-300">전문 컨설턴트와의 무료 상담으로 여러분만의 입시 전략을 수립하세요</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-gold-gradient hover:bg-gold-gradient-dark px-8 py-4 rounded-lg text-lg font-semibold transition duration-300">
+                    무료 상담 신청
+                </a>
+                <a href="programs.html" class="border-2 border-white hover:bg-white hover:text-snu-blue px-8 py-4 rounded-lg text-lg font-semibold transition duration-300">
+                    프로그램 보기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gold-gradient">스콜라시프트</h3>
+                    <p class="text-gray-300 mb-4">입시 전문가 집단으로서 학생들의 꿈을 현실로 만들어드립니다.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">주요 메뉴</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:snu-gold">소개</a></li>
+                        <li><a href="programs.html" class="hover:snu-gold">프로그램</a></li>
+                        <li><a href="strategies.html" class="hover:snu-gold">입시전략</a></li>
+                        <li><a href="contact.html" class="hover:snu-gold">상담신청</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">연락처</h4>
+                    <p class="text-gray-300 mb-2">📞 02-1234-5678</p>
+                    <p class="text-gray-300 mb-2">📧 info@scholarshift.co.kr</p>
+                    <p class="text-gray-300">📍 서울시 강남구 대치동</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 스콜라시프트. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

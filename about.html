@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소개 - 스콜라시프트</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .snu-blue { color: #003087; }
+        .bg-snu-blue { background-color: #003087; }
+        .hover\:text-snu-blue:hover { color: #003087; }
+
+        /* Gold Gradient Styles */
+        .snu-gold { color: #9F8052; } /* Fallback */
+        .text-gold-gradient {
+            background: linear-gradient(to bottom, #E4C98A, #9F8052 75%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            display: inline-block;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(to bottom, #E4C98A, #9F8052);
+            color: white;
+            border: none;
+        }
+        .hover\:bg-gold-gradient-dark:hover {
+            background: linear-gradient(to bottom, #D4B97A, #8F7242);
+        }
+        .hover\:snu-gold:hover { color: #9F8052; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- 헤더 -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                                <a href="index.html">
+                    <div class="text-2xl font-bold snu-blue leading-tight">스콜라시프트</div>
+                    <div class="text-[0.6rem] snu-blue font-medium tracking-[0.2em] -mt-1">SCHOLARSHIFT LAB</div>
+                </a>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="index.html" class="snu-blue hover:snu-gold font-medium">메인</a></li>
+                    <li><a href="about.html" class="snu-blue font-bold">소개</a></li>
+                    <li><a href="programs.html" class="snu-blue hover:snu-gold font-medium">프로그램</a></li>
+                    <li><a href="news.html" class="snu-blue hover:snu-gold font-medium">공지사항</a></li>
+                    <li><a href="strategies.html" class="snu-blue hover:snu-gold font-medium">입시전략</a></li>
+                    <li><a href="contact.html" class="snu-blue hover:snu-gold font-medium">상담신청</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 페이지 헤더 -->
+    <section class="bg-snu-blue text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">스콜라시프트 소개</h1>
+            <p class="text-xl text-gray-300">입시 전문가 집단의 철학과 전문가들을 만나보세요</p>
+        </div>
+    </section>
+
+    <!-- 컨설팅 철학 -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold snu-blue mb-6">컨설팅 철학</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
+                    스콜라시프트는 학생 개개인의 잠재력을 최대한 발휘할 수 있도록 돕는 것을 목표로 합니다.
+                    단순한 점수 향상이 아닌, 진정한 성장과 꿈의 실현을 위한 종합적인 교육 컨설팅을 제공합니다.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold snu-blue mb-6">우리의 가치</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-snu-blue rounded-full flex items-center justify-center mr-4 mt-1">
+                                <span class="text-white font-bold">1</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold snu-blue mb-2">개인 맞춤형 접근</h4>
+                                <p class="text-gray-700">학생의 성향, 관심사, 강점을 파악하여 최적의 입시 전략을 수립합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-snu-blue rounded-full flex items-center justify-center mr-4 mt-1">
+                                <span class="text-white font-bold">2</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold snu-blue mb-2">체계적 관리</h4>
+                                <p class="text-gray-700">입시 준비의 전 과정을 체계적으로 관리하고 지속적으로 피드백을 제공합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 bg-snu-blue rounded-full flex items-center justify-center mr-4 mt-1">
+                                <span class="text-white font-bold">3</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-semibold snu-blue mb-2">혁신적 프로그램</h4>
+                                <p class="text-gray-700">변화하는 입시 트렌드에 맞춘 혁신적인 교육 프로그램을 제공합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold snu-blue mb-6">종합 학습 및 진로 개발</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h4 class="font-semibold snu-blue mb-2">학습 역량 강화</h4>
+                            <p class="text-gray-700 text-sm">효과적인 학습 방법과 시간 관리 능력을 키웁니다.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h4 class="font-semibold snu-blue mb-2">진로 탐색</h4>
+                            <p class="text-gray-700 text-sm">학생의 적성과 관심사를 바탕으로 진로를 설계합니다.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h4 class="font-semibold snu-blue mb-2">자기주도성 개발</h4>
+                            <p class="text-gray-700 text-sm">스스로 목표를 설정하고 실행하는 능력을 기릅니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 컨설턴트 리스트 -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold snu-blue mb-6">전문 컨설턴트</h2>
+                <p class="text-xl text-gray-700">풍부한 경험과 전문성을 갖춘 입시 전문가들</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 이충훈 센터장 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-20 h-20 bg-snu-blue rounded-full flex items-center justify-center mr-6">
+                            <span class="text-white text-2xl font-bold">이</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold snu-blue">이충훈</h3>
+                            <p class="snu-blue font-semibold">센터장</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">연세대학교/경상대의전원 출신</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">대치동 입시센터장 역임</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">메가스터디/대성 컨설턴트</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">입시전문가 집단 스콜라시프트 설립자</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-gray-100 rounded-lg">
+                        <p class="text-sm text-gray-700 font-medium">전문 분야</p>
+                        <p class="snu-blue font-semibold">의학계열 입시, 종합전형 전략, 학생부 관리</p>
+                    </div>
+                </div>
+
+                <!-- 구민규 소장 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-20 h-20 bg-snu-blue rounded-full flex items-center justify-center mr-6">
+                            <span class="text-white text-2xl font-bold">구</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold snu-blue">구민규</h3>
+                            <p class="snu-blue font-semibold">소장</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">Scholar Shift Lab 소장</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">타임입시 교육 컨설팅실장</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">메가스터디/하늘교육 입시 전문가</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">학생부관리 전문가</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-gray-100 rounded-lg">
+                        <p class="text-sm text-gray-700 font-medium">전문 분야</p>
+                        <p class="snu-blue font-semibold">학생부 종합전형, 진로 컨설팅, 교육과정 설계</p>
+                    </div>
+                </div>
+
+                <!-- 김상현 소장 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-20 h-20 bg-snu-blue rounded-full flex items-center justify-center mr-6">
+                            <span class="text-white text-2xl font-bold">김</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold snu-blue">김상현</h3>
+                            <p class="snu-blue font-semibold">소장</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">연세대학교 경영대학 출신</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">더블코일 컨설팅 소장</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">스콜라시프트 연구소장</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">대형학원(대치) 컨설팅 전문가</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-gray-100 rounded-lg">
+                        <p class="text-sm text-gray-700 font-medium">전문 분야</p>
+                        <p class="snu-blue font-semibold">정시 배치, 경영계열 입시, 입시 데이터 분석</p>
+                    </div>
+                </div>
+
+                <!-- 이희창 컨설턴트 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="flex items-center mb-6">
+                        <div class="w-20 h-20 bg-snu-blue rounded-full flex items-center justify-center mr-6">
+                            <span class="text-white text-2xl font-bold">이</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold snu-blue">이희창</h3>
+                            <p class="snu-blue font-semibold">컨설턴트</p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">고려대학교 전기전자공학부 졸업</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">한국과학기술원(KAIST) 대학원 졸업</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">스콜라시프트 전임 컨설턴트</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="w-2 h-2 bg-snu-blue rounded-full mr-3"></span>
+                            <span class="snu-blue">이공계열 입시 전문가</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-gray-100 rounded-lg">
+                        <p class="text-sm text-gray-700 font-medium">전문 분야</p>
+                        <p class="snu-blue font-semibold">이공계열 입시, 과학 활동, 연구 역량 개발</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 섹션 -->
+    <section class="py-20 bg-snu-blue text-white">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-4xl font-bold mb-6">전문가와 함께 시작하세요</h2>
+            <p class="text-xl mb-8 text-gray-300">스콜라시프트의 전문 컨설턴트들이 여러분의 입시 성공을 위해 최선을 다하겠습니다</p>
+            <a href="contact.html" class="bg-gold-gradient hover:bg-gold-gradient-dark px-8 py-4 rounded-lg text-lg font-semibold transition duration-300 transform hover:scale-105">
+                상담 신청하기
+            </a>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gold-gradient">스콜라시프트</h3>
+                    <p class="text-gray-300 mb-4">입시 전문가 집단으로서 학생들의 꿈을 현실로 만들어드립니다.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">주요 메뉴</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="about.html" class="hover:snu-gold">소개</a></li>
+                        <li><a href="programs.html" class="hover:snu-gold">프로그램</a></li>
+                        <li><a href="strategies.html" class="hover:snu-gold">입시전략</a></li>
+                        <li><a href="contact.html" class="hover:snu-gold">상담신청</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">연락처</h4>
+                    <p class="text-gray-300 mb-2">📞 02-1234-5678</p>
+                    <p class="text-gray-300 mb-2">📧 info@scholarshift.co.kr</p>
+                    <p class="text-gray-300">📍 서울시 강남구 대치동</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 스콜라시프트. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
